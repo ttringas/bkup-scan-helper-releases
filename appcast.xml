@@ -5,6 +5,14 @@
     <description>Updates for BKUP Scan Helper.</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.0</title>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 03 Aug 2026 12:31:09 -0400</pubDate>
+      <enclosure url="https://github.com/ttringas/bkup-scan-helper-releases/releases/download/v2.0.0/BKUP-Scan-Helper-2.0.0.zip" type="application/octet-stream" sparkle:edSignature="35S9FALQOXXIj3+roqaFuT27HDzOoMVx33hV9GhGYDqKQAbb53CR9qah+TNIb07LXO2m4NRwC93M9lk8+042Aw==" length="1225863" />
+    </item>
+    <item>
       <title>Version 1.3.2</title>
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
